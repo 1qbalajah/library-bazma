@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from 'next/server';
 import { verifyPassword } from '@/lib/auth';
 
 const ADMIN_EMAIL = 'admin@libaz.com';
-const ADMIN_PASSWORD = 'syauza';
+const ADMIN_PASSWORD = 'iqbal123';
 
 export async function POST(request: NextRequest) {
   try {
